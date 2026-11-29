@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang= "es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initiaql-scale=1.0">
+        <title>Inventario de papeleria</title>
+        <link rel="stylesheet" href="estilos.css">
+    </head>
+    <body>
+
+        <header>
+            <h1>Inventario de papeleria</h1>
+            <p>Sistema de registro y administracion de productos</p>
+        </header>
+
+        <main>
+
+            <section class="formulario">
+                <h2>Registrar productos</h2>
+                
+                <form id="formulario">
+                    <label>Nombre del productos:</label>
+                    <input type="text" id="nombre" required>
+
+                    <label>Categoria:</label>
+                    <input type="text" id="categoria" required>
+
+                    <label>Precio:</label>
+                    <input type="number" id="precio"
+                    min="0" step="0.01" required>
+
+                    <label>Cantidad:</label>
+                    <input type="number" id="cantidad" required>
+
+                    <button type="submit">Guardar producto</button>
+
+                </form>
+            </section>
+
+            <section class="Inventario">
+                <h2>Productos Registrados</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>producto</th>
+                            <th>Categoria</th>
+                            <th>Precio</th>
+                            <th>Cantidad</th>
+                            <th>Accion</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="listaProductos"></tbody>
+
+                </table>
+
+            </section>
+
+        </main>
+
+        <script type="module" src="app.js"></script>
+
+    </body>
+</html>
