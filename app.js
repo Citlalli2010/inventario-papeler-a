@@ -12,7 +12,7 @@ SUPABASE_KEY
 
 const formulario = document.getElementById("formulario");
 const lista = document.getElementById("listaProductos");
-console-log(lista);
+
 
 // Consultar y mostrar los productos
 async function mostrarproductos() {
@@ -21,15 +21,6 @@ async function mostrarproductos() {
     .from("productos")
     .select();
     
-console.log(data);
-console.log(error);
-
-if (error) {
-    alert(error.message);
-    console.error(error);
-    return;
-}
-
 if (error) {
     console.error(error);
     alert("Error al consultar los productos");
@@ -97,11 +88,7 @@ formulario.addEventListener("submit", async(evento) =>{
     const {error} = await supabase
         .from("productos")
         .insert([productos]);
-        select();
-        alert(
-"Data: " + JSON.stringify(data) +
-"\nError: " + JSON.stringify(error)
-);
+        
     
     if (error) {
         console.error(error);
